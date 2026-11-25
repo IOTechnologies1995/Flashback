@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Flashback</string>
+    <string name="tagline_temporal_window">Temporal AR Optical Window</string>
+    <string name="permission_hero_title">See Through Time</string>
+    <string name="permission_hero_subtitle">Point your camera at the streets around you to peer into real archival photographs, or generate contextual historical reconstructions when records are missing.</string>
+    <string name="action_activate_lens">Activate Temporal Lens</string>
+    <string name="action_explore_without_camera">Explore Archives Without Camera</string>
+    <string name="action_reconstruct_ai">AI Chronicle</string>
+    <string name="action_nearby_archives">Archives</string>
+    <string name="action_change_location">Relocate</string>
+    <string name="action_relock_compass">Re-Lock Compass</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_close">Close</string>
+    <string name="action_open_source">View Original Record</string>
+    <string name="label_scanning_archives">Scanning open archives…</string>
+    <string name="label_no_archives_found">No archival photos matched this sector</string>
+    <string name="label_ai_fallback_prompt">Generate an AI historical interpretation from location records and surroundings.</string>
+    <string name="label_ai_reconstructing">Synthesizing historical record…</string>
+    <string name="label_ai_provenance">AI Historical Interpretation · No archival photograph matched</string>
+    <string name="label_manual_pan_hint">Drag viewfinder to pan bearing</string>
+    <string name="cd_camera_preview">Live camera temporal viewfinder</string>
+    <string name="cd_historical_overlay">Historical archival photograph overlay</string>
+    <string name="cd_close_overlay">Close historical window</string>
+    <string name="cd_relocate">Search or change location</string>
+    <string name="cd_open_archives">Open nearby archives list</string>
+    <string name="cd_ai_reconstruct">Generate AI historical reconstruction</string>
+    <string name="cd_toggle_sepia">Toggle archival sepia filter</string>
+</resources>

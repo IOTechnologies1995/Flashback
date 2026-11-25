@@ -1,0 +1,6 @@
+{
+  "name": "Flashback",
+  "description": "Immersive AR temporal window camera that overlays archival historical photos of your surroundings in real time, with AI-powered historical reconstructions when no archive exists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
